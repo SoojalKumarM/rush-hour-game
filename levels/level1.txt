@@ -1,0 +1,7 @@
+# Sample level: A = human hero (exits right), B = machine hero (exits left)
+..C....D..E.
+..C....D..E.
+AA.F...D..GG
+...F..HH....
+.I....J..KBB
+.I....J..K..
